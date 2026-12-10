@@ -1,0 +1,18 @@
+Game audio credits (CC0 assets; source files embedded in the HTML)
+
+Kenney — Interface Sounds and 50 RPG Sound Effects (CC0)
+https://opengameart.org/content/interface-sounds
+https://opengameart.org/content/50-rpg-sound-effects
+https://kenney.nl/assets/interface-sounds
+https://kenney.nl/assets/rpg-audio
+
+JaggedStone — Loopable Dungeon Ambience (CC0)
+https://opengameart.org/node/29778
+
+AntumDeluge — Fire Crackling (CC0)
+https://opengameart.org/content/fire-crackling
+
+cynicmusic / pixelsphere.org — Mysterious Ambience (song21), CC0 license option
+https://opengameart.org/content/mysterious-ambience-song21
+
+Stone rumble, low temple resonance and reward harmonics are synthesized locally.
